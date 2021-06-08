@@ -15,6 +15,7 @@ The discussions take places in the project issues.
 |  8 | Mapping element with arraysize > 1                     | No clean solution yet| [#2](https://github.com/ivoa-std/ModelInstanceInVot/issues/2)
 |  9 | Extracting ucd/desc/unit from FIELD/PARAM              | Required by MANGO  No clean solution yet  | [#5](https://github.com/ivoa-std/ModelInstanceInVot/issues/5)|
 | 10 | Mapping sexadecimal positions (1 field -> model leaves)| No clean solution yet| [#4](https://github.com/ivoa-std/ModelInstanceInVot/issues/4)|
-| 11 | GitHub project for the merge                           | TBD                                       | |
-| 12 | XML Schema                                             | TBD                                       | |
-| 13 | Spec redaction                                         | TBD                                       | |
+| 11 | Dynamic reference resolution                           | Work In Progress                          |[#6](https://github.com/ivoa-std/ModelInstanceInVot/issues/6) |
+| 12 | GitHub project for the merge                           | TBD                                       | |
+| 13 | XML Schema                                             | TBD                                       | |
+| 14 | Spec redaction                                         | TBD                                       | |
