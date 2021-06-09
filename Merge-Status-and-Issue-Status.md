@@ -17,5 +17,5 @@ The discussions take places in the project issues.
 | 10 | Mapping sexadecimal positions (1 field -> model leaves)| No clean solution yet| [#4](https://github.com/ivoa-std/ModelInstanceInVot/issues/4)|
 | 11 | Dynamic reference resolution                           | Work In Progress                          |[#6](https://github.com/ivoa-std/ModelInstanceInVot/issues/6) |
 | 12 | GitHub project for the merge                           | TBD                                       |[#7](https://github.com/ivoa-std/ModelInstanceInVot/issues/7)|
-| 13 | XML Schema                                             | TBD                                       | |
+| 13 | XML Schema                                             | TBD                                       |[#10](https://github.com/ivoa-std/ModelInstanceInVot/issues/10)|
 | 14 | Spec redaction                                         | TBD                                       |[#8](https://github.com/ivoa-std/ModelInstanceInVot/issues/8)|
