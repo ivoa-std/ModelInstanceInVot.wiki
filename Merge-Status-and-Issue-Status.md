@@ -10,7 +10,7 @@ The discussions take places in the project issues.
 |  3 | FILTER, JOIN, GROUPBY; distributed where applied       | To be consolidated (DM session conclusion)| |
 |  4 | Multiple KEYS on FILTER                                | Consensus (Syntax to be tuned with regard to #3) |               
 |  5 | roles within MIIVOT ATTRIBUTE/INSTANCE                 | Laurent really insists to keep that| [#1](https://github.com/ivoa-std/ModelInstanceInVot/issues/1)|              
-|  6 | GLOBALS/TEMPLATE vs TABLE_MAPPING/TABLE_RAW_TEMPLATE   | Let's keep  GLOBALS/TEMPLATE              | [#9](https://github.com/ivoa-std/ModelInstanceInVot/issues/9)|
+| [6](globals-templates) | GLOBALS/TEMPLATE vs TABLE_MAPPING/TABLE_RAW_TEMPLATE   | Let's keep  GLOBALS/TEMPLATE              | [#9](https://github.com/ivoa-std/ModelInstanceInVot/issues/9)|
 |  7 | GROUP_BY  key extraction issue                         | No clean solution yet| [#3](https://github.com/ivoa-std/ModelInstanceInVot/issues/3)|
 |  8 | Mapping element with arraysize > 1                     | No clean solution yet| [#2](https://github.com/ivoa-std/ModelInstanceInVot/issues/2)
 |  9 | Extracting ucd/desc/unit from FIELD/PARAM              | Required by MANGO  No clean solution yet  | [#5](https://github.com/ivoa-std/ModelInstanceInVot/issues/5)|
