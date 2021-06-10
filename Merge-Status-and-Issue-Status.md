@@ -5,7 +5,7 @@ The discussions take places in the project issues.
 
 | Id | Issue                                                  | Status                                    | issue |
 |----|--------------------------------------------------------|-------------------------------------------|---|
-|  1 | Multiple model declaration                             | To be consolidated (DM session conclusion)| |
+|  [1](mutliple-model-declaration) | Multiple model declaration                             | To be consolidated (DM session conclusion)| |
 |  2 | COLUMN, CONSTANT, LITERAL, REFERENCE into INSTANCE     | To be consolidated (DM session conclusion)| |
 |  3 | FILTER, JOIN, GROUPBY; distributed where applied       | To be consolidated (DM session conclusion)| |
 |  4 | Multiple KEYS on FILTER                                | Consensus (Syntax to be tuned with regard to #3) |               
