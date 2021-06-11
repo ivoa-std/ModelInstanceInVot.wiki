@@ -9,5 +9,7 @@ Consolidated syntax
     <MODEL name="meas" url="https://www.ivoa.net/xml/Meas/20200908/Meas-v1.0.vo-dml.xml" />    
     <MODEL name="coords" url="https://www.ivoa.net/xml/STC/20200908/Coords-v1.0.vo-dml.xml" />
   </MODELS>
+  ...
+  ...
 </VODML>
 ```
