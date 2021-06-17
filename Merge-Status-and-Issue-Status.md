@@ -8,7 +8,7 @@ The discussions take places in the project issues.
 |  [1](mutliple-model-declaration) | Multiple model declaration                             | To be consolidated (DM session conclusion)| |
 |  2 | COLUMN, CONSTANT, LITERAL, REFERENCE into INSTANCE     | To be consolidated (DM session conclusion)| |
 |  3 | FILTER, JOIN, GROUPBY; distributed where applied       | To be consolidated (DM session conclusion)| [#11](https://github.com/ivoa-std/ModelInstanceInVot/issues/11) |
-|  4 | Multiple KEYS on FILTER                                | Consensus (Syntax to be tuned with regard to #3) |  [#11](https://github.com/ivoa-std/ModelInstanceInVot/issues/11)|             
+|  [4](filters-with-multiple-keys) | Multiple KEYS on FILTER                                | Consensus (Syntax to be tuned with regard to #3) |  [#11](https://github.com/ivoa-std/ModelInstanceInVot/issues/11)|             
 |  5 | roles within MIIVOT ATTRIBUTE/INSTANCE                 | Laurent really insists to keep that| [#1](https://github.com/ivoa-std/ModelInstanceInVot/issues/1)|              
 | [6](globals-templates) | GLOBALS/TEMPLATE vs TABLE_MAPPING/TABLE_RAW_TEMPLATE   | Resolved - keep  GLOBALS/TEMPLATE              | [#9](https://github.com/ivoa-std/ModelInstanceInVot/issues/9)|
 |  [7](Groupby) | GROUP_BY  key extraction issue                         | No clean solution yet| [#3](https://github.com/ivoa-std/ModelInstanceInVot/issues/3)|
